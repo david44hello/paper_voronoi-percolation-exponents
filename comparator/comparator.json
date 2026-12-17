@@ -1,0 +1,31 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "VoronoiPercolation",
+  "definition_names": [],
+  "theorem_names": [
+    "VoronoiPercolation.lemma_2_1_a",
+    "VoronoiPercolation.lemma_2_1_b",
+    "VoronoiPercolation.lemma_2_1_b_cells",
+    "VoronoiPercolation.lemma_6_1_item1",
+    "VoronoiPercolation.lemma_6_1_item1_cells",
+    "VoronoiPercolation.lemma_6_1_item2",
+    "VoronoiPercolation.lemma_6_1_item2_cells",
+    "VoronoiPercolation.lemma_6_1_item3_cells",
+    "VoronoiPercolation.lemma_6_1_item3_inside",
+    "VoronoiPercolation.lemma_6_3_cross",
+    "VoronoiPercolation.lemma_6_4",
+    "VoronoiPercolation.display_6_28",
+    "VoronoiPercolation.thm_1_3_b_exponent",
+    "VoronoiPercolation.thm_1_3_c_exponent",
+    "VoronoiPercolation.thm_1_3_d_exponent",
+    "VoronoiPercolation.thm_1_3_e_substitution",
+    "VoronoiPercolation.thm_1_5_b_exponent",
+    "VoronoiPercolation.thm_1_4_b_first_moment"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
