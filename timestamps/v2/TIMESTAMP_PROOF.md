@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 16:01:19 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `dd8061dd059191a1b5c2aae1d4e5dd3407617c77d292d7d70101f31b4d61aa48`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 16:01:17 UTC** (signed by DigiCert, serial `0x5EACD429AD3FCA7DE1EAD3E763A19AA5`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981326 at 2026-12-23 16:18:15 UTC** (block hash `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -20,8 +20,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `dd8061dd059191a1b5c2aae1d4e5dd3407617c77d292d7d70101f31b4d61aa48`) at **`2026-12-23 16:01:17 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `voronoi_percolation_exponents_v2_frozen.pdf.tsr` certifies `voronoi_percolation_exponents_v2_frozen.pdf` (SHA-256 `e8e2463034e4d55408404a5174ec7e38c5cd31d2a474efcefc486b071f2f355c`) at **`2026-12-23 16:01:17 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `dd8061dd059191a1b5c2aae1d4e5dd3407617c77d292d7d70101f31b4d61aa48`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `voronoi_percolation_exponents_v2_frozen.pdf.ots` certifies `voronoi_percolation_exponents_v2_frozen.pdf` (SHA-256 `e8e2463034e4d55408404a5174ec7e38c5cd31d2a474efcefc486b071f2f355c`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `dd8061dd059191a1b5c2aae1d4e5dd3407617c77d292d7d70101f31b4d61aa48`) — **Confirmed in Bitcoin block #981326 at `2026-12-23 16:18:15 UTC`** (block `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`).
+- **OpenTimestamps (`.ots`):** `voronoi_percolation_exponents_v2_frozen.pdf.ots` certifies `voronoi_percolation_exponents_v2_frozen.pdf` (SHA-256 `e8e2463034e4d55408404a5174ec7e38c5cd31d2a474efcefc486b071f2f355c`) — **Confirmed in Bitcoin block #981326 at `2026-12-23 16:18:15 UTC`** (block `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25571623
